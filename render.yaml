@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: timetable-prototype
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    disk:
+      name: timetable-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: TIMETABLE_DATA_DIR
+        value: /var/data/timetable-data
+      - key: TIMETABLE_APP_USER
+        sync: false
+      - key: TIMETABLE_APP_PASSWORD
+        sync: false
+      - key: TIMETABLE_APP_SECRET
+        generateValue: true

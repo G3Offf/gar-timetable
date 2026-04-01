@@ -1,0 +1,25 @@
+{
+  "name": "timetable-automation",
+  "version": "1.0.0",
+  "description": "Web app for managing stocktake scheduling, follow-ups, and customer records.",
+  "main": "src/server.js",
+  "scripts": {
+    "build-schedule": "node src/build-schedule.js",
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "test": "node src/build-schedule.js --help && node src/server.js --check"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "better-sqlite3": "^12.4.1",
+    "express": "^5.1.0",
+    "multer": "^2.0.2",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
